@@ -1,8 +1,14 @@
 import requests
+from typing import List, Dict
+
 from src.parser import Parser
 
 
 class HH(Parser):
+    """
+    Класс для работы с API HeadHunter
+    """
+
     def __init__(self, file_worker):
         super().__init__(file_worker)
         self.url = "https://api.hh.ru/vacancies"
@@ -13,12 +19,12 @@ class HH(Parser):
             "per_page": 100
         }
 
-    def load_vacancies(self, keyword: str):
+    def load_vacancies(self, keyword: str) -> List[Dict]:
         self.params["text"] = keyword
         self.params["page"] = 0
-        vacancies = []
+        vacancies: List[Dict] = []
 
-        while self.params["page"] < 5:  # ограничим, чтобы не грузить всё
+        while self.params["page"] < 5:
             response = requests.get(
                 self.url,
                 headers=self.headers,
