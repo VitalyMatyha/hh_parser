@@ -1,7 +1,9 @@
+from typing import List
+
 import requests
-from typing import List, Dict
 
 from src.parser import Parser
+from src.vacancy import Vacancy
 
 
 class HH(Parser):
@@ -19,10 +21,10 @@ class HH(Parser):
             "per_page": 100
         }
 
-    def load_vacancies(self, keyword: str) -> List[Dict]:
+    def load_vacancies(self, keyword: str) -> List[Vacancy]:
         self.params["text"] = keyword
         self.params["page"] = 0
-        vacancies: List[Dict] = []
+        vacancies: List[Vacancy] = []
 
         while self.params["page"] < 5:
             response = requests.get(
@@ -35,8 +37,11 @@ class HH(Parser):
                 break
 
             data = response.json()
-            vacancies.extend(data.get("items", []))
+
+            for item in data.get("items", []):
+                vacancies.append(Vacancy.from_hh(item))
+
             self.params["page"] += 1
 
-        self.file_worker.save(vacancies)
+        self.file_worker.save([v.__dict__ for v in vacancies])
         return vacancies
