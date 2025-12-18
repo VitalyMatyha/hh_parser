@@ -71,3 +71,5 @@ vacancies = hh_parser.load_vacancies("python")
 Запуск:
 pytest tests/
 
+Файл с покрытием тестов %
+test_coverage.html
