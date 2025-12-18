@@ -24,12 +24,6 @@
     "url": "https://hh.ru/vacancy/128880111"
   },
   {
-    "title": "Backend разработчик (middle)",
-    "salary_from": 12000000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128851347"
-  },
-  {
     "title": "Middle/Senior Python developer",
     "salary_from": null,
     "salary_to": null,
@@ -40,6 +34,12 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128833804"
+  },
+  {
+    "title": "Backend разработчик (middle)",
+    "salary_from": 12000000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128851347"
   },
   {
     "title": "Backend-разработчик (Python / FastAPI)",
@@ -84,6 +84,12 @@
     "url": "https://hh.ru/vacancy/128780018"
   },
   {
+    "title": "Аналитик данных (Data analyst) в управление организации и проведения процессов переписи",
+    "salary_from": 12000000,
+    "salary_to": 15000000,
+    "url": "https://hh.ru/vacancy/128851604"
+  },
+  {
     "title": "Senior QA инженер",
     "salary_from": null,
     "salary_to": null,
@@ -102,22 +108,16 @@
     "url": "https://hh.ru/vacancy/128135802"
   },
   {
-    "title": "Аналитик данных (Data analyst) в управление организации и проведения процессов переписи",
-    "salary_from": 12000000,
-    "salary_to": 15000000,
-    "url": "https://hh.ru/vacancy/128851604"
+    "title": "Аналитик данных",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/127073497"
   },
   {
     "title": "Java-разработчик (Atlassian Jira / ScriptRunner)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128853519"
-  },
-  {
-    "title": "Аналитик данных",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127073497"
   },
   {
     "title": "Младший аналитик данных",
@@ -132,12 +132,6 @@
     "url": "https://hh.ru/vacancy/128881272"
   },
   {
-    "title": "Аналитик данных (г. Москва)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128875564"
-  },
-  {
     "title": "Обработчик данных",
     "salary_from": null,
     "salary_to": null,
@@ -148,6 +142,12 @@
     "salary_from": 40000,
     "salary_to": 60000,
     "url": "https://hh.ru/vacancy/128866812"
+  },
+  {
+    "title": "Аналитик данных (г. Москва)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128875564"
   },
   {
     "title": "Тестировщик/QA",
@@ -174,28 +174,28 @@
     "url": "https://hh.ru/vacancy/128841195"
   },
   {
-    "title": "QA специалист",
-    "salary_from": 120000,
-    "salary_to": 240000,
-    "url": "https://hh.ru/vacancy/128727385"
-  },
-  {
-    "title": "Frontend-разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128857566"
-  },
-  {
     "title": "Junior Prompt engineer/ Промт-инженер",
     "salary_from": 90000,
     "salary_to": 130000,
     "url": "https://hh.ru/vacancy/128589615"
   },
   {
+    "title": "QA специалист",
+    "salary_from": 120000,
+    "salary_to": 240000,
+    "url": "https://hh.ru/vacancy/128727385"
+  },
+  {
     "title": "Системный администратор",
     "salary_from": null,
     "salary_to": 8000000,
     "url": "https://hh.ru/vacancy/128785408"
+  },
+  {
+    "title": "Frontend-разработчик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128857566"
   },
   {
     "title": "Python developer (FastApi)/Разработчик Python",
@@ -216,16 +216,16 @@
     "url": "https://hh.ru/vacancy/128805944"
   },
   {
-    "title": "Senior frontend developer",
-    "salary_from": 200000,
-    "salary_to": 350000,
-    "url": "https://hh.ru/vacancy/128880305"
-  },
-  {
     "title": "Junior Python developer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128829261"
+  },
+  {
+    "title": "Senior frontend developer",
+    "salary_from": 200000,
+    "salary_to": 350000,
+    "url": "https://hh.ru/vacancy/128880305"
   },
   {
     "title": "Middle QA Engineer",
@@ -258,16 +258,16 @@
     "url": "https://hh.ru/vacancy/128862039"
   },
   {
-    "title": "QA engineer",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128854441"
-  },
-  {
     "title": "Младший аналитик данных",
     "salary_from": 80000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128545820"
+  },
+  {
+    "title": "QA engineer",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128854441"
   },
   {
     "title": "Golang Разработчик/Golang developer (TROK)",
@@ -294,10 +294,10 @@
     "url": "https://hh.ru/vacancy/128775488"
   },
   {
-    "title": "Python-разработчик/аналитик",
+    "title": "Python developer / Разработчик Python",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128881788"
+    "url": "https://hh.ru/vacancy/128725099"
   },
   {
     "title": "Веб-картограф",
@@ -312,12 +312,6 @@
     "url": "https://hh.ru/vacancy/121671481"
   },
   {
-    "title": "Python developer / Разработчик Python",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128725099"
-  },
-  {
     "title": "Python-разработчик",
     "salary_from": 100000,
     "salary_to": null,
@@ -328,6 +322,12 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128762692"
+  },
+  {
+    "title": "Python-разработчик/аналитик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128881788"
   },
   {
     "title": "QA инженер",
@@ -360,12 +360,6 @@
     "url": "https://hh.ru/vacancy/128791497"
   },
   {
-    "title": "Финансовый аналитик",
-    "salary_from": 2500,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128879177"
-  },
-  {
     "title": "Manual Frontend QA (web, mobile) / Ручной тестировщик",
     "salary_from": null,
     "salary_to": null,
@@ -376,6 +370,12 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128851580"
+  },
+  {
+    "title": "Финансовый аналитик",
+    "salary_from": 2500,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128879177"
   },
   {
     "title": "Заместитель начальника инспекции Департамента аудита образования, науки и инноваций",
@@ -396,6 +396,12 @@
     "url": "https://hh.ru/vacancy/128757232"
   },
   {
+    "title": "Data-аналитик / Data-инженер / Дата-аналитик / Дата-инженер",
+    "salary_from": 300000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128806437"
+  },
+  {
     "title": "Аналитик данных",
     "salary_from": 80000,
     "salary_to": null,
@@ -406,12 +412,6 @@
     "salary_from": 200000,
     "salary_to": 250000,
     "url": "https://hh.ru/vacancy/128861864"
-  },
-  {
-    "title": "Data-аналитик / Data-инженер / Дата-аналитик / Дата-инженер",
-    "salary_from": 300000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128806437"
   },
   {
     "title": "Специалист по ценообразованию",
@@ -426,16 +426,16 @@
     "url": "https://hh.ru/vacancy/128778712"
   },
   {
-    "title": "Python разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128833593"
-  },
-  {
     "title": "Системный аналитик",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128736711"
+  },
+  {
+    "title": "Python разработчик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128833593"
   },
   {
     "title": "Python-разработчик",
@@ -456,16 +456,16 @@
     "url": "https://hh.ru/vacancy/128844736"
   },
   {
-    "title": "Python Developer / Специалист по автоматизации (рекламное агентство)",
-    "salary_from": 100000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128870558"
-  },
-  {
     "title": "Data Scientist Intern/Junior in Financial Risk Management team",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/127949831"
+  },
+  {
+    "title": "Python Developer / Специалист по автоматизации (рекламное агентство)",
+    "salary_from": 100000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128870558"
   },
   {
     "title": "Backend разработчик",
@@ -498,6 +498,12 @@
     "url": "https://hh.ru/vacancy/128077418"
   },
   {
+    "title": "UX Researcher",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128881288"
+  },
+  {
     "title": "Стажер Data Scientist (Classic ML)",
     "salary_from": null,
     "salary_to": null,
@@ -516,16 +522,10 @@
     "url": "https://hh.ru/vacancy/128751313"
   },
   {
-    "title": "UX Researcher",
+    "title": "Python-разработчик",
     "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128881288"
-  },
-  {
-    "title": "Python разработчик (Middle+/Senior) ГИБРИД!",
-    "salary_from": null,
-    "salary_to": 410000,
-    "url": "https://hh.ru/vacancy/128762270"
+    "salary_to": 250000,
+    "url": "https://hh.ru/vacancy/128842035"
   },
   {
     "title": "Аналитик данных",
@@ -534,10 +534,10 @@
     "url": "https://hh.ru/vacancy/128771219"
   },
   {
-    "title": "Python-разработчик",
+    "title": "Python разработчик (Middle+/Senior) ГИБРИД!",
     "salary_from": null,
-    "salary_to": 250000,
-    "url": "https://hh.ru/vacancy/128842035"
+    "salary_to": 410000,
+    "url": "https://hh.ru/vacancy/128762270"
   },
   {
     "title": "Python Developer",
@@ -546,28 +546,28 @@
     "url": "https://hh.ru/vacancy/128841960"
   },
   {
-    "title": "Системный аналитик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128752959"
-  },
-  {
     "title": "QA инженер (Manual)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128704199"
   },
   {
-    "title": "Junior+ Python разработчик (г. Хабаровск)",
-    "salary_from": 120000,
-    "salary_to": 130000,
-    "url": "https://hh.ru/vacancy/128777023"
+    "title": "Системный аналитик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128752959"
   },
   {
     "title": "Системный администратор",
     "salary_from": null,
     "salary_to": 165000,
     "url": "https://hh.ru/vacancy/128734797"
+  },
+  {
+    "title": "Junior+ Python разработчик (г. Хабаровск)",
+    "salary_from": 120000,
+    "salary_to": 130000,
+    "url": "https://hh.ru/vacancy/128777023"
   },
   {
     "title": "Продуктовый аналитик",
@@ -582,16 +582,16 @@
     "url": "https://hh.ru/vacancy/128811017"
   },
   {
-    "title": "Senior Data Scientist",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128858730"
-  },
-  {
     "title": "Специалист по обработке данных",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128786821"
+  },
+  {
+    "title": "Senior Data Scientist",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128858730"
   },
   {
     "title": "Лидер стрима",
@@ -600,22 +600,10 @@
     "url": "https://hh.ru/vacancy/128775332"
   },
   {
-    "title": "Fullstack QA Engineer",
-    "salary_from": 180000,
-    "salary_to": 270000,
-    "url": "https://hh.ru/vacancy/128781921"
-  },
-  {
     "title": "Python Developer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128785073"
-  },
-  {
-    "title": "Аналитик данных",
-    "salary_from": 70000,
-    "salary_to": 100000,
-    "url": "https://hh.ru/vacancy/128527730"
   },
   {
     "title": "Backend-разработчик",
@@ -624,22 +612,22 @@
     "url": "https://hh.ru/vacancy/128723760"
   },
   {
+    "title": "Fullstack QA Engineer",
+    "salary_from": 180000,
+    "salary_to": 270000,
+    "url": "https://hh.ru/vacancy/128781921"
+  },
+  {
+    "title": "Аналитик данных",
+    "salary_from": 70000,
+    "salary_to": 100000,
+    "url": "https://hh.ru/vacancy/128527730"
+  },
+  {
     "title": "Требуется Логист для маркетплейса Вб",
     "salary_from": 50000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128746677"
-  },
-  {
-    "title": "Начальник отдела разработки",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128824096"
-  },
-  {
-    "title": "Стажёр-тестировщик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128708821"
   },
   {
     "title": "Middle Backend разработчик",
@@ -648,22 +636,34 @@
     "url": "https://hh.ru/vacancy/128816890"
   },
   {
-    "title": "Backend-разработчик",
-    "salary_from": 200000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128087946"
-  },
-  {
     "title": "Разработчик (Junior) / Помощник разработчика",
     "salary_from": 50000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128700623"
   },
   {
+    "title": "Стажёр-тестировщик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128708821"
+  },
+  {
+    "title": "Начальник отдела разработки",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128824096"
+  },
+  {
     "title": "Python middle разработчик",
     "salary_from": 90000,
     "salary_to": 130000,
     "url": "https://hh.ru/vacancy/128790969"
+  },
+  {
+    "title": "Backend-разработчик",
+    "salary_from": 200000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128087946"
   },
   {
     "title": "Junior Backend разработчик",
@@ -684,16 +684,16 @@
     "url": "https://hh.ru/vacancy/128821352"
   },
   {
-    "title": "Python-разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128814188"
-  },
-  {
     "title": "Младший тестировщик ПО",
     "salary_from": 70000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128115701"
+  },
+  {
+    "title": "Python-разработчик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128814188"
   },
   {
     "title": "Аналитик данных",
@@ -750,16 +750,16 @@
     "url": "https://hh.ru/vacancy/128710482"
   },
   {
-    "title": "Специалист по внедрению информационных систем",
-    "salary_from": 150000,
-    "salary_to": 220000,
-    "url": "https://hh.ru/vacancy/128831084"
-  },
-  {
     "title": "Аналитик данных",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/127883120"
+  },
+  {
+    "title": "Специалист по внедрению информационных систем",
+    "salary_from": 150000,
+    "salary_to": 220000,
+    "url": "https://hh.ru/vacancy/128831084"
   },
   {
     "title": "QA manual middle (web) / ручной тестировщик",
@@ -786,28 +786,10 @@
     "url": "https://hh.ru/vacancy/128769140"
   },
   {
-    "title": "QA engineer (NGFW)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/126664388"
-  },
-  {
     "title": "Аналитик данных",
     "salary_from": 160000,
     "salary_to": 180000,
     "url": "https://hh.ru/vacancy/128743839"
-  },
-  {
-    "title": "Python-разработчик по автоматизации данных (парсинг и автоматизация)",
-    "salary_from": 60000,
-    "salary_to": 70000,
-    "url": "https://hh.ru/vacancy/128777803"
-  },
-  {
-    "title": "Автотестировщик / QA Automation Engineer",
-    "salary_from": null,
-    "salary_to": 200000,
-    "url": "https://hh.ru/vacancy/128800085"
   },
   {
     "title": "QA Team Lead",
@@ -816,16 +798,34 @@
     "url": "https://hh.ru/vacancy/128751130"
   },
   {
-    "title": "ML-инженер / ML Engineer (с пониманием бэкенда)",
+    "title": "Python-разработчик по автоматизации данных (парсинг и автоматизация)",
+    "salary_from": 60000,
+    "salary_to": 70000,
+    "url": "https://hh.ru/vacancy/128777803"
+  },
+  {
+    "title": "QA engineer (NGFW)",
     "salary_from": null,
-    "salary_to": 250000,
-    "url": "https://hh.ru/vacancy/128866282"
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/126664388"
   },
   {
     "title": "Python developer",
     "salary_from": 120000,
     "salary_to": 150000,
     "url": "https://hh.ru/vacancy/128796376"
+  },
+  {
+    "title": "Автотестировщик / QA Automation Engineer",
+    "salary_from": null,
+    "salary_to": 200000,
+    "url": "https://hh.ru/vacancy/128800085"
+  },
+  {
+    "title": "ML-инженер / ML Engineer (с пониманием бэкенда)",
+    "salary_from": null,
+    "salary_to": 250000,
+    "url": "https://hh.ru/vacancy/128866282"
   },
   {
     "title": "Ученик в 16-ю Школу программистов hh.ru",
@@ -840,12 +840,6 @@
     "url": "https://hh.ru/vacancy/128708154"
   },
   {
-    "title": "Аналитик данных",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128865439"
-  },
-  {
     "title": "Аналитик",
     "salary_from": 150000,
     "salary_to": 180000,
@@ -858,10 +852,10 @@
     "url": "https://hh.ru/vacancy/128860027"
   },
   {
-    "title": "Аналитик-исследователь",
+    "title": "Аналитик данных",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128838033"
+    "url": "https://hh.ru/vacancy/128865439"
   },
   {
     "title": "Senior Python developer/разработчик Python",
@@ -876,16 +870,22 @@
     "url": "https://hh.ru/vacancy/128296793"
   },
   {
-    "title": "Backend-разработчик",
+    "title": "Аналитик-исследователь",
     "salary_from": null,
-    "salary_to": 160000,
-    "url": "https://hh.ru/vacancy/128762623"
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128838033"
   },
   {
     "title": "Frontend-разработчик",
     "salary_from": 250000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/127869919"
+  },
+  {
+    "title": "Backend-разработчик",
+    "salary_from": null,
+    "salary_to": 160000,
+    "url": "https://hh.ru/vacancy/128762623"
   },
   {
     "title": "Стажёр-инженер по автотестированию, Поиск, Ozon Tech",
@@ -930,12 +930,6 @@
     "url": "https://hh.ru/vacancy/128081806"
   },
   {
-    "title": "DevOps-инженер (Junior)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128872239"
-  },
-  {
     "title": "Middle+ / Senior Rust Developer",
     "salary_from": 2000,
     "salary_to": null,
@@ -946,6 +940,12 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128865478"
+  },
+  {
+    "title": "DevOps-инженер (Junior)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128872239"
   },
   {
     "title": "Product manager (AI&Data)",
@@ -960,6 +960,12 @@
     "url": "https://hh.ru/vacancy/128771458"
   },
   {
+    "title": "Python-разработчик в e-grocery бизнес",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128724260"
+  },
+  {
     "title": "Middle Python Developer",
     "salary_from": null,
     "salary_to": null,
@@ -970,12 +976,6 @@
     "salary_from": 85000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128710318"
-  },
-  {
-    "title": "Python-разработчик в e-grocery бизнес",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128724260"
   },
   {
     "title": "Аналитик данных",
@@ -1008,16 +1008,16 @@
     "url": "https://hh.ru/vacancy/127914773"
   },
   {
-    "title": "Python Developer / Backend (парсеры)",
-    "salary_from": 60000,
-    "salary_to": 160000,
-    "url": "https://hh.ru/vacancy/128754739"
-  },
-  {
     "title": "Аналитик BI/SQL",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128711559"
+  },
+  {
+    "title": "Python Developer / Backend (парсеры)",
+    "salary_from": 60000,
+    "salary_to": 160000,
+    "url": "https://hh.ru/vacancy/128754739"
   },
   {
     "title": "Разработчик Python",
@@ -1068,12 +1068,6 @@
     "url": "https://hh.ru/vacancy/128754326"
   },
   {
-    "title": "Senior Backend Engineer",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128864450"
-  },
-  {
     "title": "DevOps Engineer",
     "salary_from": null,
     "salary_to": null,
@@ -1098,10 +1092,10 @@
     "url": "https://hh.ru/vacancy/127301961"
   },
   {
-    "title": "Senior Backend",
-    "salary_from": 1000000,
+    "title": "Senior Backend Engineer",
+    "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128852362"
+    "url": "https://hh.ru/vacancy/128864450"
   },
   {
     "title": "Python-разработчик",
@@ -1116,16 +1110,10 @@
     "url": "https://hh.ru/vacancy/128521997"
   },
   {
-    "title": "Аналитик данных/ Data analyst",
-    "salary_from": null,
+    "title": "Senior Backend",
+    "salary_from": 1000000,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128861931"
-  },
-  {
-    "title": "Инженер по тестированию (Application Security)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128836619"
+    "url": "https://hh.ru/vacancy/128852362"
   },
   {
     "title": "Операционный аналитик",
@@ -1140,22 +1128,28 @@
     "url": "https://hh.ru/vacancy/128693496"
   },
   {
-    "title": "DevOps-инженер (Яндекс Браузер для организаций)",
-    "salary_from": 78000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128864269"
-  },
-  {
-    "title": "Junior Data Analyst в Скоринг [Big Data, МТС Веб Сервисы]",
+    "title": "Инженер по тестированию (Application Security)",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128879464"
+    "url": "https://hh.ru/vacancy/128836619"
+  },
+  {
+    "title": "Аналитик данных/ Data analyst",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128861931"
   },
   {
     "title": "Middle Python Developer",
     "salary_from": null,
     "salary_to": 200000,
     "url": "https://hh.ru/vacancy/126925366"
+  },
+  {
+    "title": "DevOps-инженер (Яндекс Браузер для организаций)",
+    "salary_from": 78000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128864269"
   },
   {
     "title": "Разработчик Python/Django (Full-time, middle/senior full-stack)",
@@ -1176,10 +1170,10 @@
     "url": "https://hh.ru/vacancy/128862286"
   },
   {
-    "title": "ICT Support System Administrator",
+    "title": "Junior Data Analyst в Скоринг [Big Data, МТС Веб Сервисы]",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128859224"
+    "url": "https://hh.ru/vacancy/128879464"
   },
   {
     "title": "Fullstack-разработчик (React / NextJS)",
@@ -1194,10 +1188,10 @@
     "url": "https://hh.ru/vacancy/128748971"
   },
   {
-    "title": "Технический руководитель проектов",
+    "title": "ICT Support System Administrator",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128749693"
+    "url": "https://hh.ru/vacancy/128859224"
   },
   {
     "title": "Junior Backend Developer (Python / FastAPI)",
@@ -1206,16 +1200,16 @@
     "url": "https://hh.ru/vacancy/128376392"
   },
   {
+    "title": "Технический руководитель проектов",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128749693"
+  },
+  {
     "title": "AI-инженер (Low-Code)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128586468"
-  },
-  {
-    "title": "QA инженер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128241961"
   },
   {
     "title": "Стажер AI-автоматизации / Интеграции / Аналитика",
@@ -1224,10 +1218,10 @@
     "url": "https://hh.ru/vacancy/128251824"
   },
   {
-    "title": "Project Manager",
-    "salary_from": 200000,
-    "salary_to": 300000,
-    "url": "https://hh.ru/vacancy/128749238"
+    "title": "QA инженер",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128241961"
   },
   {
     "title": "Python Developer (Telegram)",
@@ -1242,6 +1236,12 @@
     "url": "https://hh.ru/vacancy/128703709"
   },
   {
+    "title": "Project Manager",
+    "salary_from": 200000,
+    "salary_to": 300000,
+    "url": "https://hh.ru/vacancy/128749238"
+  },
+  {
     "title": "Backend-разработчик",
     "salary_from": 160000,
     "salary_to": 180000,
@@ -1254,28 +1254,28 @@
     "url": "https://hh.ru/vacancy/128631565"
   },
   {
-    "title": "Главный специалист",
-    "salary_from": 75752,
-    "salary_to": 112736,
-    "url": "https://hh.ru/vacancy/128601258"
-  },
-  {
-    "title": "Дата-партнер (DWH)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128836877"
-  },
-  {
     "title": "Аналитик PowerBI",
     "salary_from": 6000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128664249"
   },
   {
+    "title": "Главный специалист",
+    "salary_from": 75752,
+    "salary_to": 112736,
+    "url": "https://hh.ru/vacancy/128601258"
+  },
+  {
     "title": "Инженер по информационной безопасности",
     "salary_from": 2000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128775591"
+  },
+  {
+    "title": "Дата-партнер (DWH)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128836877"
   },
   {
     "title": "Аналитик Fine-BI",
@@ -1296,28 +1296,28 @@
     "url": "https://hh.ru/vacancy/128483927"
   },
   {
-    "title": "Python-разработчик middle (FastAPI, AI/ML)",
-    "salary_from": 230000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128627433"
-  },
-  {
     "title": "Middle Python Developer (TravelTech)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128812745"
   },
   {
-    "title": "Младший разработчик С++",
-    "salary_from": 60000,
-    "salary_to": 90000,
-    "url": "https://hh.ru/vacancy/128857694"
+    "title": "Python-разработчик middle (FastAPI, AI/ML)",
+    "salary_from": 230000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128627433"
   },
   {
     "title": "Python Developer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128759747"
+  },
+  {
+    "title": "Младший разработчик С++",
+    "salary_from": 60000,
+    "salary_to": 90000,
+    "url": "https://hh.ru/vacancy/128857694"
   },
   {
     "title": "Python-разработчик",
@@ -1374,12 +1374,6 @@
     "url": "https://hh.ru/vacancy/128757355"
   },
   {
-    "title": "Data engineer (DBT)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128761959"
-  },
-  {
     "title": "DevOps Engineer (Intern \\ Junior)",
     "salary_from": null,
     "salary_to": 100000,
@@ -1396,6 +1390,12 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128756169"
+  },
+  {
+    "title": "Data engineer (DBT)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128761959"
   },
   {
     "title": "Системный администратор",
@@ -1416,6 +1416,12 @@
     "url": "https://hh.ru/vacancy/128740331"
   },
   {
+    "title": "Стажёр/Backend-разработчик (Python)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128750255"
+  },
+  {
     "title": "Ведущий разработчик систем машинного зрения и нейросетей",
     "salary_from": null,
     "salary_to": null,
@@ -1426,12 +1432,6 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128736052"
-  },
-  {
-    "title": "Стажёр/Backend-разработчик (Python)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128750255"
   },
   {
     "title": "Python-разработчик",
@@ -1464,12 +1464,6 @@
     "url": "https://hh.ru/vacancy/128791661"
   },
   {
-    "title": "Бизнес-аналитик (Тераплан)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128826441"
-  },
-  {
     "title": "IT Support Assistant",
     "salary_from": null,
     "salary_to": null,
@@ -1482,10 +1476,10 @@
     "url": "https://hh.ru/vacancy/128760971"
   },
   {
-    "title": "AI-разработчик (Python, LangChain / LangGraph)",
+    "title": "Бизнес-аналитик (Тераплан)",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128770197"
+    "url": "https://hh.ru/vacancy/128826441"
   },
   {
     "title": "DevOps инженер",
@@ -1494,16 +1488,22 @@
     "url": "https://hh.ru/vacancy/128269798"
   },
   {
-    "title": "Python Backend / Computer Vision Developer",
+    "title": "AI-разработчик (Python, LangChain / LangGraph)",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128833202"
+    "url": "https://hh.ru/vacancy/128770197"
   },
   {
     "title": "Продуктовый аналитик в команду карточки товара",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128737365"
+  },
+  {
+    "title": "Python Backend / Computer Vision Developer",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128833202"
   },
   {
     "title": "Системный администратор",
@@ -1518,16 +1518,16 @@
     "url": "https://hh.ru/vacancy/128628127"
   },
   {
-    "title": "Senior python разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128824610"
-  },
-  {
     "title": "Application Tech Support Engineer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128814545"
+  },
+  {
+    "title": "Senior python разработчик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128824610"
   },
   {
     "title": "DevOps engineer",
@@ -1548,16 +1548,16 @@
     "url": "https://hh.ru/vacancy/128741260"
   },
   {
-    "title": "Специалист по анализу защищенности / Пентестер",
-    "salary_from": null,
-    "salary_to": 550000,
-    "url": "https://hh.ru/vacancy/128840171"
-  },
-  {
     "title": "Стажер Python-разработчик",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128661064"
+  },
+  {
+    "title": "Специалист по анализу защищенности / Пентестер",
+    "salary_from": null,
+    "salary_to": 550000,
+    "url": "https://hh.ru/vacancy/128840171"
   },
   {
     "title": "Junior Data Analyst",
@@ -1584,6 +1584,12 @@
     "url": "https://hh.ru/vacancy/128740467"
   },
   {
+    "title": "Senior/TeamLead Python-разработчик",
+    "salary_from": 300000,
+    "salary_to": 500000,
+    "url": "https://hh.ru/vacancy/128862578"
+  },
+  {
     "title": "Аналитик",
     "salary_from": 60000,
     "salary_to": 80000,
@@ -1594,12 +1600,6 @@
     "salary_from": 185000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128835686"
-  },
-  {
-    "title": "Backend-разработчик на Python",
-    "salary_from": 200000,
-    "salary_to": 250000,
-    "url": "https://hh.ru/vacancy/128879577"
   },
   {
     "title": "Младший аналитик данных (стажер)",
@@ -1614,10 +1614,10 @@
     "url": "https://hh.ru/vacancy/128783424"
   },
   {
-    "title": "Тестировщик АБС ЦФТ и интеграционных сервисов",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128879188"
+    "title": "Backend-разработчик на Python",
+    "salary_from": 200000,
+    "salary_to": 250000,
+    "url": "https://hh.ru/vacancy/128879577"
   },
   {
     "title": "ТИМ\\Bim-Координатор",
@@ -1632,22 +1632,10 @@
     "url": "https://hh.ru/vacancy/128747931"
   },
   {
-    "title": "Senior/TeamLead Python-разработчик",
-    "salary_from": 300000,
-    "salary_to": 500000,
-    "url": "https://hh.ru/vacancy/128862578"
-  },
-  {
-    "title": "Fullstack-аналитик (бизнес-аналитик + аналитик данных)",
+    "title": "Тестировщик АБС ЦФТ и интеграционных сервисов",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128872840"
-  },
-  {
-    "title": "Аналитик больших данных/Data Scientist",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128731045"
+    "url": "https://hh.ru/vacancy/128879188"
   },
   {
     "title": "Backend-разработчик Python (Middle)",
@@ -1656,22 +1644,34 @@
     "url": "https://hh.ru/vacancy/128836864"
   },
   {
+    "title": "Аналитик больших данных/Data Scientist",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128731045"
+  },
+  {
     "title": "Senior Backend разработчик (Python/Rust/Golang)",
     "salary_from": 250000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128742960"
   },
   {
-    "title": "Системный администратор",
+    "title": "Fullstack-аналитик (бизнес-аналитик + аналитик данных)",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128855349"
+    "url": "https://hh.ru/vacancy/128872840"
   },
   {
     "title": "Middle+/Senior Python developer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128691660"
+  },
+  {
+    "title": "Системный администратор",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128855349"
   },
   {
     "title": "Junior/Middle Python developer",
@@ -1686,16 +1686,16 @@
     "url": "https://hh.ru/vacancy/128542215"
   },
   {
-    "title": "Cистемный администратор в дежурную службу",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128828127"
-  },
-  {
     "title": "Business Development Manager (Partnerships) — Online Gaming / iGaming",
     "salary_from": 2000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128740287"
+  },
+  {
+    "title": "Cистемный администратор в дежурную службу",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128828127"
   },
   {
     "title": "Математик-аналитик",
@@ -1728,6 +1728,12 @@
     "url": "https://hh.ru/vacancy/128393454"
   },
   {
+    "title": "Аналитик по работе с данными / Младший Data Engineer",
+    "salary_from": 60000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128786155"
+  },
+  {
     "title": "QA-инженер (Engineer)/Тестировщик/Инженер по тестированию",
     "salary_from": 60000,
     "salary_to": 150000,
@@ -1740,22 +1746,16 @@
     "url": "https://hh.ru/vacancy/128658854"
   },
   {
-    "title": "Аналитик по работе с данными / Младший Data Engineer",
-    "salary_from": 60000,
+    "title": "Junior QA Engineer / Тестировщик",
+    "salary_from": 80000,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128786155"
+    "url": "https://hh.ru/vacancy/128704470"
   },
   {
     "title": "Системный аналитик (Middle+\\Senior)",
     "salary_from": 280000,
     "salary_to": 350000,
     "url": "https://hh.ru/vacancy/128818847"
-  },
-  {
-    "title": "Junior QA Engineer / Тестировщик",
-    "salary_from": 80000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128704470"
   },
   {
     "title": "Главный специалист по BIM (BIM менеджер)",
@@ -1800,22 +1800,10 @@
     "url": "https://hh.ru/vacancy/128797899"
   },
   {
-    "title": "Senior PHP-разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128874665"
-  },
-  {
     "title": "Python-разработчик",
     "salary_from": 180000,
     "salary_to": 240000,
     "url": "https://hh.ru/vacancy/128423864"
-  },
-  {
-    "title": "Senior Machine Learning Engineer",
-    "salary_from": 400000,
-    "salary_to": 650000,
-    "url": "https://hh.ru/vacancy/128836250"
   },
   {
     "title": "Продуктовый аналитик (корзина)",
@@ -1824,16 +1812,28 @@
     "url": "https://hh.ru/vacancy/128737598"
   },
   {
-    "title": "Backend-разработчик для ИИ — Go / PHP",
-    "salary_from": 3000,
-    "salary_to": 5500,
-    "url": "https://hh.ru/vacancy/128723968"
+    "title": "Senior Machine Learning Engineer",
+    "salary_from": 400000,
+    "salary_to": 650000,
+    "url": "https://hh.ru/vacancy/128836250"
   },
   {
     "title": "Data analyst / Аналитик данных (стажер)",
     "salary_from": 90000,
     "salary_to": 100000,
     "url": "https://hh.ru/vacancy/128790869"
+  },
+  {
+    "title": "Backend-разработчик для ИИ — Go / PHP",
+    "salary_from": 3000,
+    "salary_to": 5500,
+    "url": "https://hh.ru/vacancy/128723968"
+  },
+  {
+    "title": "Senior PHP-разработчик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128874665"
   },
   {
     "title": "Программист",
@@ -1848,18 +1848,6 @@
     "url": "https://hh.ru/vacancy/127928128"
   },
   {
-    "title": "QA инженер (ручное тестирование)",
-    "salary_from": 100000,
-    "salary_to": 150000,
-    "url": "https://hh.ru/vacancy/128662134"
-  },
-  {
-    "title": "ML-инженер",
-    "salary_from": 250000,
-    "salary_to": 400000,
-    "url": "https://hh.ru/vacancy/128779089"
-  },
-  {
     "title": "Системный инженер",
     "salary_from": null,
     "salary_to": null,
@@ -1870,6 +1858,18 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128141675"
+  },
+  {
+    "title": "QA инженер (ручное тестирование)",
+    "salary_from": 100000,
+    "salary_to": 150000,
+    "url": "https://hh.ru/vacancy/128662134"
+  },
+  {
+    "title": "ML-инженер",
+    "salary_from": 250000,
+    "salary_to": 400000,
+    "url": "https://hh.ru/vacancy/128779089"
   },
   {
     "title": "Аналитик данных",
@@ -1884,22 +1884,16 @@
     "url": "https://hh.ru/vacancy/128007586"
   },
   {
+    "title": "Web разработчик",
+    "salary_from": 100000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128319211"
+  },
+  {
     "title": "Пентестер",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128825678"
-  },
-  {
-    "title": "Биоинформатик/математик (разработка NGS тест-систем для клинической диагностики)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128825791"
-  },
-  {
-    "title": "Аналитик-исследователь | Data Analyst",
-    "salary_from": 120000,
-    "salary_to": 200000,
-    "url": "https://hh.ru/vacancy/128339147"
   },
   {
     "title": "Инженер по автоматизации/prompt-инженер",
@@ -1908,16 +1902,22 @@
     "url": "https://hh.ru/vacancy/128697001"
   },
   {
+    "title": "Аналитик-исследователь | Data Analyst",
+    "salary_from": 120000,
+    "salary_to": 200000,
+    "url": "https://hh.ru/vacancy/128339147"
+  },
+  {
     "title": "Аналитик данных",
     "salary_from": 6000000,
     "salary_to": 10000000,
     "url": "https://hh.ru/vacancy/128698084"
   },
   {
-    "title": "Web разработчик",
-    "salary_from": 100000,
+    "title": "Биоинформатик/математик (разработка NGS тест-систем для клинической диагностики)",
+    "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128319211"
+    "url": "https://hh.ru/vacancy/128825791"
   },
   {
     "title": "Системный администратор",
@@ -1944,6 +1944,12 @@
     "url": "https://hh.ru/vacancy/128656043"
   },
   {
+    "title": "Релиз менеджер",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128878658"
+  },
+  {
     "title": "Game Development Studio Lead",
     "salary_from": null,
     "salary_to": null,
@@ -1956,16 +1962,16 @@
     "url": "https://hh.ru/vacancy/128267270"
   },
   {
-    "title": "Релиз менеджер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128878658"
-  },
-  {
     "title": "SDET Python (Kaspersky OS)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128319962"
+  },
+  {
+    "title": "Python разработчик Middle в офис",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128831717"
   },
   {
     "title": "LLM-инженер (Middle)",
@@ -1980,28 +1986,10 @@
     "url": "https://hh.ru/vacancy/128790997"
   },
   {
-    "title": "Python разработчик Middle в офис",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128831717"
-  },
-  {
-    "title": "DevOps-инженер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128810240"
-  },
-  {
     "title": "Рабочий по уходу за животными",
     "salary_from": 50000,
     "salary_to": 55000,
     "url": "https://hh.ru/vacancy/128810537"
-  },
-  {
-    "title": "Python-разработчик (фитнес-клуб)",
-    "salary_from": 80000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127957890"
   },
   {
     "title": "Аналитик",
@@ -2016,6 +2004,12 @@
     "url": "https://hh.ru/vacancy/128419908"
   },
   {
+    "title": "Python-разработчик (фитнес-клуб)",
+    "salary_from": 80000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/127957890"
+  },
+  {
     "title": "Стажёр в IT-аудит",
     "salary_from": null,
     "salary_to": null,
@@ -2026,6 +2020,12 @@
     "salary_from": 2500,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128786087"
+  },
+  {
+    "title": "DevOps-инженер",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128810240"
   },
   {
     "title": "Python разработчик",
@@ -2040,16 +2040,16 @@
     "url": "https://hh.ru/vacancy/128739181"
   },
   {
-    "title": "Разработчик БПЛА",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128764967"
-  },
-  {
     "title": "Python Developer",
     "salary_from": 50000,
     "salary_to": 70000,
     "url": "https://hh.ru/vacancy/128616945"
+  },
+  {
+    "title": "Разработчик БПЛА",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128764967"
   },
   {
     "title": "Программист-разработчик Go",
@@ -2088,12 +2088,6 @@
     "url": "https://hh.ru/vacancy/128795369"
   },
   {
-    "title": "Специалист по интеллектуальному анализу данных (гибрид)",
-    "salary_from": null,
-    "salary_to": 380000,
-    "url": "https://hh.ru/vacancy/128878725"
-  },
-  {
     "title": "Администратор баз данных",
     "salary_from": 165000,
     "salary_to": 188694,
@@ -2104,24 +2098,6 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128372565"
-  },
-  {
-    "title": "Антифрод-аналитик (ПОД/ФТ)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128862211"
-  },
-  {
-    "title": "DevOps Engineer (Linux / Monitoring / Elasticsearch)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127138239"
-  },
-  {
-    "title": "Data аналитик",
-    "salary_from": 291000,
-    "salary_to": 292000,
-    "url": "https://hh.ru/vacancy/128367057"
   },
   {
     "title": "Senior QA engineer (pytest)",
@@ -2136,22 +2112,34 @@
     "url": "https://hh.ru/vacancy/128792036"
   },
   {
-    "title": "Data Scientist/ML - аналитик",
-    "salary_from": null,
+    "title": "Ведущий разработчик (Frontend developer / Vue. js)",
+    "salary_from": 200000,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128877525"
+    "url": "https://hh.ru/vacancy/128825856"
   },
   {
-    "title": "ML-инженер",
-    "salary_from": 180000,
-    "salary_to": 250000,
-    "url": "https://hh.ru/vacancy/128749325"
+    "title": "Data аналитик",
+    "salary_from": 291000,
+    "salary_to": 292000,
+    "url": "https://hh.ru/vacancy/128367057"
   },
   {
     "title": "Business Analyst (Power BI) / Бизнес-аналитик",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128795330"
+  },
+  {
+    "title": "DevOps Engineer (Linux / Monitoring / Elasticsearch)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/127138239"
+  },
+  {
+    "title": "ML-инженер",
+    "salary_from": 180000,
+    "salary_to": 250000,
+    "url": "https://hh.ru/vacancy/128749325"
   },
   {
     "title": "Penetration Tester",
@@ -2166,22 +2154,34 @@
     "url": "https://hh.ru/vacancy/128785400"
   },
   {
+    "title": "Антифрод-аналитик (ПОД/ФТ)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128862211"
+  },
+  {
     "title": "AI/ML Engineer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128763178"
   },
   {
+    "title": "Data Scientist/ML - аналитик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128877525"
+  },
+  {
+    "title": "Специалист по интеллектуальному анализу данных (гибрид)",
+    "salary_from": null,
+    "salary_to": 380000,
+    "url": "https://hh.ru/vacancy/128878725"
+  },
+  {
     "title": "Python Backend Developer (FinTech Core)",
     "salary_from": 1000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128102299"
-  },
-  {
-    "title": "Ведущий разработчик (Frontend developer / Vue. js)",
-    "salary_from": 200000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128825856"
   },
   {
     "title": "Marketing Data Analyst",
@@ -2214,6 +2214,12 @@
     "url": "https://hh.ru/vacancy/128724009"
   },
   {
+    "title": "Системный аналитик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128861718"
+  },
+  {
     "title": "Инженер-программист встраиваемых систем (Junior, Junior+)",
     "salary_from": 80000,
     "salary_to": 120000,
@@ -2230,12 +2236,6 @@
     "salary_from": null,
     "salary_to": 4500,
     "url": "https://hh.ru/vacancy/128753471"
-  },
-  {
-    "title": "Системный аналитик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128861718"
   },
   {
     "title": "QA Engineer (Тестировщик)",
@@ -2262,10 +2262,10 @@
     "url": "https://hh.ru/vacancy/128441250"
   },
   {
-    "title": "BI-аналитик",
+    "title": "Backend-разработчик",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128144556"
+    "url": "https://hh.ru/vacancy/128464972"
   },
   {
     "title": "DevOps-инженер (Senior)",
@@ -2286,22 +2286,16 @@
     "url": "https://hh.ru/vacancy/128089314"
   },
   {
+    "title": "BI-аналитик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128144556"
+  },
+  {
     "title": "Back-end разработчик",
     "salary_from": 55000,
     "salary_to": 85000,
     "url": "https://hh.ru/vacancy/128327304"
-  },
-  {
-    "title": "BI- Аналитик (Superset)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128750684"
-  },
-  {
-    "title": "Инженер 2-й линии технической поддержки клиентов в VK Tech",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128825529"
   },
   {
     "title": "Backend-разработчик / Junior-Middle",
@@ -2316,16 +2310,16 @@
     "url": "https://hh.ru/vacancy/128330067"
   },
   {
+    "title": "BI- Аналитик (Superset)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128750684"
+  },
+  {
     "title": "Аналитик данных",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128672300"
-  },
-  {
-    "title": "Аналитик данных / Data Analyst",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128878222"
   },
   {
     "title": "Специалист по нормативно-справочной информации",
@@ -2334,10 +2328,28 @@
     "url": "https://hh.ru/vacancy/128761262"
   },
   {
+    "title": "Инженер 2-й линии технической поддержки клиентов в VK Tech",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128825529"
+  },
+  {
     "title": "Аналитик маркетинговых данных (Power BI)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128784458"
+  },
+  {
+    "title": "Python middle backend developer",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128828963"
+  },
+  {
+    "title": "Аналитик данных / Data Analyst",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128878222"
   },
   {
     "title": "Junior Python Developer",
@@ -2358,28 +2370,16 @@
     "url": "https://hh.ru/vacancy/128764442"
   },
   {
-    "title": "Python middle backend developer",
+    "title": "DevOps-инженер",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128828963"
+    "url": "https://hh.ru/vacancy/127901375"
   },
   {
     "title": "Junior Python Developer",
     "salary_from": 75000,
     "salary_to": 110000,
     "url": "https://hh.ru/vacancy/127953185"
-  },
-  {
-    "title": "Backend-разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128464972"
-  },
-  {
-    "title": "DevOps-инженер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127901375"
   },
   {
     "title": "BIM-администратор",
@@ -2418,12 +2418,6 @@
     "url": "https://hh.ru/vacancy/127968058"
   },
   {
-    "title": "Data Engineer в MAX (Senior)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128824765"
-  },
-  {
     "title": "React-разработчик",
     "salary_from": null,
     "salary_to": null,
@@ -2434,6 +2428,18 @@
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128812356"
+  },
+  {
+    "title": "Data Engineer в MAX (Senior)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128824765"
+  },
+  {
+    "title": "Data Science (LLM/NLP)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128824978"
   },
   {
     "title": "DWH Developer/Разработчик DWH",
@@ -2458,12 +2464,6 @@
     "salary_from": 200000,
     "salary_to": 250000,
     "url": "https://hh.ru/vacancy/128394604"
-  },
-  {
-    "title": "Data Science (LLM/NLP)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128824978"
   },
   {
     "title": "Data Analyst (CVM)",
@@ -2514,6 +2514,12 @@
     "url": "https://hh.ru/vacancy/128812025"
   },
   {
+    "title": "AI Engineer (RAG / LLM)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128880532"
+  },
+  {
     "title": "Главный аналитик",
     "salary_from": null,
     "salary_to": null,
@@ -2544,10 +2550,22 @@
     "url": "https://hh.ru/vacancy/128775016"
   },
   {
+    "title": "Аналитик Junior",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/127544557"
+  },
+  {
     "title": "Системный / Продуктовый аналитик",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128486209"
+  },
+  {
+    "title": "Python Developer",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128746395"
   },
   {
     "title": "QA Automation Engineer (Data / ETL) Middle+/Senior",
@@ -2556,34 +2574,16 @@
     "url": "https://hh.ru/vacancy/128762566"
   },
   {
-    "title": "Аналитик по ценообразованию",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128818591"
-  },
-  {
-    "title": "Data Engineer/Analyst",
-    "salary_from": null,
-    "salary_to": 320000,
-    "url": "https://hh.ru/vacancy/128861688"
-  },
-  {
     "title": "Стажер в команду Data-аналитики (non-food FMCG компания)",
     "salary_from": null,
     "salary_to": 100000,
     "url": "https://hh.ru/vacancy/128784275"
   },
   {
-    "title": "AI Engineer (RAG / LLM)",
+    "title": "Аналитик по ценообразованию",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128880532"
-  },
-  {
-    "title": "Python developer (Middle)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127492651"
+    "url": "https://hh.ru/vacancy/128818591"
   },
   {
     "title": "BIM-менеджер",
@@ -2592,16 +2592,22 @@
     "url": "https://hh.ru/vacancy/128529729"
   },
   {
-    "title": "Аналитик Junior",
+    "title": "Python developer (Middle)",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/127544557"
+    "url": "https://hh.ru/vacancy/127492651"
   },
   {
     "title": "Ведущий специалист тестирования (SDet)",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128150560"
+  },
+  {
+    "title": "Data Engineer/Analyst",
+    "salary_from": null,
+    "salary_to": 320000,
+    "url": "https://hh.ru/vacancy/128861688"
   },
   {
     "title": "QA Engineer / Тестировщик ПО (QA auto)",
@@ -2616,18 +2622,6 @@
     "url": "https://hh.ru/vacancy/128711287"
   },
   {
-    "title": "Python Developer",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128746395"
-  },
-  {
-    "title": "DevOps-инженер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128854634"
-  },
-  {
     "title": "Python Backend Developer",
     "salary_from": null,
     "salary_to": null,
@@ -2640,40 +2634,10 @@
     "url": "https://hh.ru/vacancy/128370033"
   },
   {
-    "title": "Python разработчик (Middle/Middle+)",
-    "salary_from": 400000,
-    "salary_to": 800000,
-    "url": "https://hh.ru/vacancy/128814774"
-  },
-  {
-    "title": "Инженер по информационной безопасности / Information Security engineer",
+    "title": "DevOps-инженер",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128824142"
-  },
-  {
-    "title": "Системный администратор Linux",
-    "salary_from": null,
-    "salary_to": 200000,
-    "url": "https://hh.ru/vacancy/128694098"
-  },
-  {
-    "title": "Senior DevOps (Healthcare domain)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128843710"
-  },
-  {
-    "title": "SQL-разработчик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127912321"
-  },
-  {
-    "title": "Инженер по тестированию ПО (Junior)",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/127065972"
+    "url": "https://hh.ru/vacancy/128854634"
   },
   {
     "title": "Практикант-разработчик Python (ИИ-лаборатория)",
@@ -2682,34 +2646,64 @@
     "url": "https://hh.ru/vacancy/128547585"
   },
   {
+    "title": "Системный администратор Linux",
+    "salary_from": null,
+    "salary_to": 200000,
+    "url": "https://hh.ru/vacancy/128694098"
+  },
+  {
+    "title": "Инженер по информационной безопасности / Information Security engineer",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128824142"
+  },
+  {
+    "title": "Инженер по тестированию ПО (Junior)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/127065972"
+  },
+  {
+    "title": "Python разработчик (Middle/Middle+)",
+    "salary_from": 400000,
+    "salary_to": 800000,
+    "url": "https://hh.ru/vacancy/128814774"
+  },
+  {
+    "title": "SQL-разработчик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/127912321"
+  },
+  {
     "title": "Специалист по работе с данными/SQL разработчик",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128695760"
   },
   {
-    "title": "Data Engineer",
+    "title": "Backend Engineer",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128889412"
+    "url": "https://hh.ru/vacancy/128889777"
   },
   {
-    "title": "Аналитик по автоматизации бизнес-процессов (Python / SQL)",
-    "salary_from": 80000,
+    "title": "Аналитик данных - статистик",
+    "salary_from": 60000,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128879447"
+    "url": "https://hh.ru/vacancy/128620916"
+  },
+  {
+    "title": "Senior DevOps (Healthcare domain)",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128843710"
   },
   {
     "title": "Системный аналитик/Бизнес-аналитик",
     "salary_from": 150000,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/114811435"
-  },
-  {
-    "title": "Senior QA Engineer",
-    "salary_from": 300000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128036883"
   },
   {
     "title": "Java разработчик в команду рекомендаций (Middle+)",
@@ -2724,16 +2718,22 @@
     "url": "https://hh.ru/vacancy/128527544"
   },
   {
-    "title": "Аналитик данных - статистик",
-    "salary_from": 60000,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128620916"
-  },
-  {
     "title": "Мидл-разработчик",
     "salary_from": 100000,
     "salary_to": 150000,
     "url": "https://hh.ru/vacancy/128659219"
+  },
+  {
+    "title": "Senior QA Engineer",
+    "salary_from": 300000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128036883"
+  },
+  {
+    "title": "Аналитик по автоматизации бизнес-процессов (Python / SQL)",
+    "salary_from": 80000,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128879447"
   },
   {
     "title": "Дата инженер / аналитик данных / Junior",
@@ -2742,10 +2742,22 @@
     "url": "https://hh.ru/vacancy/128447396"
   },
   {
+    "title": "DataOps engineer",
+    "salary_from": 260000,
+    "salary_to": 300000,
+    "url": "https://hh.ru/vacancy/128874849"
+  },
+  {
     "title": "Python-разработчик",
     "salary_from": 150000,
     "salary_to": 200000,
     "url": "https://hh.ru/vacancy/128706993"
+  },
+  {
+    "title": "Data Engineer",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128889412"
   },
   {
     "title": "Data Scientist",
@@ -2758,12 +2770,6 @@
     "salary_from": 300,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128700358"
-  },
-  {
-    "title": "DataOps engineer",
-    "salary_from": 260000,
-    "salary_to": 300000,
-    "url": "https://hh.ru/vacancy/128874849"
   },
   {
     "title": "Специалист по кибербезопасности",
@@ -2790,16 +2796,22 @@
     "url": "https://hh.ru/vacancy/126963102"
   },
   {
-    "title": "Младший инженер по тестированию ПО (Linux)",
-    "salary_from": null,
-    "salary_to": 99000,
-    "url": "https://hh.ru/vacancy/127759351"
-  },
-  {
     "title": "Junior Python Developer",
     "salary_from": null,
     "salary_to": 800,
     "url": "https://hh.ru/vacancy/128036831"
+  },
+  {
+    "title": "Senior QA Python",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128861530"
+  },
+  {
+    "title": "Младший инженер по тестированию ПО (Linux)",
+    "salary_from": null,
+    "salary_to": 99000,
+    "url": "https://hh.ru/vacancy/127759351"
   },
   {
     "title": "Data аналитик (python)",
@@ -2812,6 +2824,12 @@
     "salary_from": null,
     "salary_to": 200000,
     "url": "https://hh.ru/vacancy/128738461"
+  },
+  {
+    "title": "Специалист по планированию поставок импортной продукции",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128831812"
   },
   {
     "title": "AI-инженер",
@@ -2844,16 +2862,16 @@
     "url": "https://hh.ru/vacancy/128677448"
   },
   {
-    "title": "ML-инженер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128730110"
-  },
-  {
     "title": "SDET Python",
     "salary_from": 120000,
     "salary_to": 230000,
     "url": "https://hh.ru/vacancy/128793687"
+  },
+  {
+    "title": "ML-инженер",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128730110"
   },
   {
     "title": "Аналитик данных",
@@ -2868,12 +2886,6 @@
     "url": "https://hh.ru/vacancy/127986182"
   },
   {
-    "title": "Senior QA Python",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128861530"
-  },
-  {
     "title": "Python-разработчик (scraping)",
     "salary_from": null,
     "salary_to": 250000,
@@ -2886,16 +2898,16 @@
     "url": "https://hh.ru/vacancy/128687537"
   },
   {
+    "title": "Продуктовый аналитик",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128547089"
+  },
+  {
     "title": "Python-разработчик",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128756500"
-  },
-  {
-    "title": "Team Lead QA",
-    "salary_from": 300000,
-    "salary_to": 350000,
-    "url": "https://hh.ru/vacancy/127925277"
   },
   {
     "title": "Backend-разработчик",
@@ -2904,16 +2916,16 @@
     "url": "https://hh.ru/vacancy/128016999"
   },
   {
-    "title": "Продуктовый аналитик",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128547089"
-  },
-  {
     "title": "Python-разработчик",
     "salary_from": 100000,
     "salary_to": 150000,
     "url": "https://hh.ru/vacancy/128376779"
+  },
+  {
+    "title": "Team Lead QA",
+    "salary_from": 300000,
+    "salary_to": 350000,
+    "url": "https://hh.ru/vacancy/127925277"
   },
   {
     "title": "Специалист сопровождения ЦФА",
@@ -2922,22 +2934,10 @@
     "url": "https://hh.ru/vacancy/128375057"
   },
   {
-    "title": "Разработчик C++ (реверс-инжиниринг)",
+    "title": "Junior+ Data/Business Analyst",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128862731"
-  },
-  {
-    "title": "Программист",
-    "salary_from": 30000,
-    "salary_to": 35000,
-    "url": "https://hh.ru/vacancy/128866055"
-  },
-  {
-    "title": "Senior DevOps инженер [Kubernetes]",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128818216"
+    "url": "https://hh.ru/vacancy/128501198"
   },
   {
     "title": "AI Prompt & Portfolio Engineer Intern (AI Software)",
@@ -2946,10 +2946,10 @@
     "url": "https://hh.ru/vacancy/126791452"
   },
   {
-    "title": "Junior+ Data/Business Analyst",
+    "title": "Разработчик C++ (реверс-инжиниринг)",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128501198"
+    "url": "https://hh.ru/vacancy/128862731"
   },
   {
     "title": "Python-разработчик",
@@ -2958,10 +2958,16 @@
     "url": "https://hh.ru/vacancy/128467428"
   },
   {
-    "title": "Специалист по планированию поставок импортной продукции",
+    "title": "Senior DevOps инженер [Kubernetes]",
     "salary_from": null,
     "salary_to": null,
-    "url": "https://hh.ru/vacancy/128831812"
+    "url": "https://hh.ru/vacancy/128818216"
+  },
+  {
+    "title": "Программист",
+    "salary_from": 30000,
+    "salary_to": 35000,
+    "url": "https://hh.ru/vacancy/128866055"
   },
   {
     "title": "Руководитель дирекции (кредитный antifraud)",
@@ -2982,21 +2988,15 @@
     "url": "https://hh.ru/vacancy/128813007"
   },
   {
-    "title": "Инженер по ручному тестированию DWDM / сетевой инженер",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/128714573"
-  },
-  {
-    "title": "Middle QA engineer + AI",
-    "salary_from": null,
-    "salary_to": null,
-    "url": "https://hh.ru/vacancy/124890847"
-  },
-  {
     "title": "QA Engineer",
     "salary_from": null,
     "salary_to": null,
     "url": "https://hh.ru/vacancy/128468713"
+  },
+  {
+    "title": "Инженер по ручному тестированию DWDM / сетевой инженер",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/128714573"
   }
 ]
