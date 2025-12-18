@@ -1,5 +1,5 @@
 from typing import Optional, Dict
-
+from typing import List
 
 class Vacancy:
     """
@@ -39,3 +39,28 @@ class Vacancy:
             salary = "Не указана"
 
         return f"{self.title} | Зарплата: {salary} | {self.url}"
+
+    @staticmethod
+    def filter_by_salary(vacancies: List["Vacancy"], min_salary: int) -> List["Vacancy"]:
+        """
+        Фильтрация вакансий по минимальной зарплате
+        """
+        result = []
+
+        for vacancy in vacancies:
+            salary = vacancy.salary_from or vacancy.salary_to
+            if salary and salary >= min_salary:
+                result.append(vacancy)
+
+        return result
+
+    @staticmethod
+    def sort_by_salary(vacancies: List["Vacancy"], reverse: bool = True) -> List["Vacancy"]:
+        """
+        Сортировка вакансий по зарплате
+        """
+        return sorted(
+            vacancies,
+            key=lambda v: v.salary_from or v.salary_to or 0,
+            reverse=reverse
+        )
