@@ -9,7 +9,11 @@ def main():
     hh = HH(file_worker)
 
     vacancies = hh.load_vacancies(keyword)
-    print(f"Найдено вакансий: {len(vacancies)}")
+
+    print(f"\nНайдено вакансий: {len(vacancies)}\n")
+
+    for vacancy in vacancies[:10]:
+        print(vacancy)
 
 
 if __name__ == "__main__":
