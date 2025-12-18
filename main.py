@@ -1,0 +1,16 @@
+from src.hh import HH
+from src.file_worker import FileWorker
+
+
+def main():
+    keyword = input("Введите ключевое слово для поиска вакансий: ")
+
+    file_worker = FileWorker("data/vacancies.json")
+    hh = HH(file_worker)
+
+    vacancies = hh.load_vacancies(keyword)
+    print(f"Найдено вакансий: {len(vacancies)}")
+
+
+if __name__ == "__main__":
+    main()
