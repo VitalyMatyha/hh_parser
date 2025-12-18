@@ -7,3 +7,5 @@ class Vacancy:
 
     def __str__(self):
         return f"{self.title} | {self.salary_from}-{self.salary_to} | {self.url}"
+
+

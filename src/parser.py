@@ -8,3 +8,5 @@ class Parser(ABC):
     @abstractmethod
     def load_vacancies(self, keyword: str):
         pass
+
+
