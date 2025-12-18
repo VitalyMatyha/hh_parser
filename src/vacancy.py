@@ -1,5 +1,4 @@
-from typing import Optional, Dict
-from typing import List
+from typing import Optional, Dict, List
 
 class Vacancy:
     """
@@ -17,6 +16,10 @@ class Vacancy:
         self.salary_from = salary_from
         self.salary_to = salary_to
         self.url = url
+
+    def __repr__(self):
+        salary = f"{self.salary_from or '—'}-{self.salary_to or '—'}"
+        return f"Vacancy(title={self.title!r}, salary={salary}, url={self.url!r})"
 
     @classmethod
     def from_hh(cls, data: Dict) -> "Vacancy":
@@ -64,3 +67,4 @@ class Vacancy:
             key=lambda v: v.salary_from or v.salary_to or 0,
             reverse=reverse
         )
+
